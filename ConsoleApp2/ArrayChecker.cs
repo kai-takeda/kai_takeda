@@ -18,7 +18,7 @@ namespace ConsoleApp2
             }
             else
             {
-                Console.WriteLine("含んでいません");
+                Console.WriteLine("含みたかったです");
             }
 
             Console.WriteLine();
